@@ -1,0 +1,13 @@
+{
+  "name": "apsiri-scidraw",
+  "description": "Browser-based scientific and research data visualization tool derived from RAWGraphs.",
+  "homepage": "https://www.apsiri.cn/scidraw/",
+  "topics": [
+    "data-visualization",
+    "research",
+    "d3",
+    "rawgraphs",
+    "charts",
+    "apsiri"
+  ]
+}
